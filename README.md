@@ -108,6 +108,12 @@ Published request limits.
 
 - [Artera Rate Limits](https://apis.io/rate-limits/artera/artera-rate-limits/)
 
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Artera Finops](https://apis.io/finops/artera/artera-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -128,18 +134,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 50.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 50.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
 | Contract quality | 39.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 57.9 |
+| Operational transparency | 52.4 |
 | Developer ergonomics | 56.0 |
-| Access clarity | 50.0 |
+| Access clarity | 55.3 |
 
-**Agent readiness 25.2** — agent-aware
+**Agent readiness 24.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -152,7 +158,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -164,6 +170,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 28.1** — Health
 
